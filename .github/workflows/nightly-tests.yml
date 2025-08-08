@@ -19,7 +19,7 @@ on:
 jobs:
   tests:
     timeout-minutes: 720  # 12 hours
-    runs-on: [self-hosted-ghr-custom, size-s-x64, profile-consensusSpecs]
+    runs-on: puzl-ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
